@@ -1,0 +1,18 @@
+{
+  "name": "elysia-sse-date-issue",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "server": "bun run src/index.ts",
+    "client": "bun run src/client.ts",
+    "reproduce": "bun run src/index.ts & sleep 1 && bun run src/client.ts; kill %1 2>/dev/null"
+  },
+  "dependencies": {
+    "@elysiajs/eden": "^1.4.6",
+    "elysia": "latest"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  },
+  "module": "src/index.js"
+}
